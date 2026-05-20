@@ -1,0 +1,24 @@
+# Detection Dataset Configuration
+# Edit class names and paths to match your project
+
+path: ./dataset          # Root dataset directory (relative to project root)
+train: images/train      # Train images
+val: images/val          # Validation images
+test: images/test        # Test images (optional)
+
+# Number of classes
+nc: 9
+
+names:
+  0: stationery
+  1: phone_electronics
+  2: eyewear
+  3: drinkware
+  4: footwear
+  5: watch
+  6: cutting_tools
+  7: purse
+  8: keys
+
+# Optional: class weights for imbalanced datasets
+# weights: [1.0, 2.0, 1.5]

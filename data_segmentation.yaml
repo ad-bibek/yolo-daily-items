@@ -1,0 +1,20 @@
+# Segmentation Dataset Configuration
+# Same structure as detection — labels use polygon format instead of bbox
+
+path: ./dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 9
+
+names:
+  0: stationery
+  1: phone_electronics
+  2: eyewear
+  3: drinkware
+  4: footwear
+  5: watch
+  6: cutting_tools
+  7: purse
+  8: keys
